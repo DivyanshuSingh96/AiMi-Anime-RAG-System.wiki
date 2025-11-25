@@ -1,6 +1,3 @@
-### 📄 **Page 5: Features & Capabilities**
-
-
 # ✨ Features & Business Capabilities
 
 AiMi isn't just code; it's a **Business-in-a-Box**. Here is what you can do with the Ultimate Tier 3 ecosystem.
