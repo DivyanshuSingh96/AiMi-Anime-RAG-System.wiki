@@ -19,7 +19,7 @@ AiMi is designed to be **Hardware-Aware**. It automatically optimizes itself for
 
 ## 🚀 Automated Installation (The Easy Way)
 
-We have included an **Automated Installer** script (`setup.py`) that handles everything for you.
+I have included an **Automated Installer** script (`setup.py`) that handles everything for you.
 
 ### Step 1: Create Virtual Environment
 
