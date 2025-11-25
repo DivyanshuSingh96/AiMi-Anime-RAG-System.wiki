@@ -17,6 +17,9 @@ AiMi is a production-grade **Retrieval-Augmented Generation (RAG)** engine and v
 | **👑 Tier 3** | **Ultimate Ecosystem** (Apps + Receipts + Business) | [Get Ecosystem](https://divyanshu369.gumroad.com/l/aimi-anime-ecosystem) |
 | **📂 Sample** | Free 500-row dataset for testing | [Kaggle Sample](https://www.kaggle.com/datasets/divyanshusingh369/aimi-anime-rag-and-receipts-dataset-sample/data) |
 
+🔥 Launch Offer: Get 10% off Tier 3 with code: AIMILAUNCH (Ends Nov 28)
+👉 **[Get the Complete Ecosystem + 10% OFF (Tier 3)](https://divyanshu369.gumroad.com/l/aimi-anime-ecosystem/AIMILAUNCH)**
+
 ---
 
 ## 🧠 What makes AiMi different?
