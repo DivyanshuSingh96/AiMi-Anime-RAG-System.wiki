@@ -1,5 +1,3 @@
-### 📄 **Page 3: Dataset Schema**
-
 # 📊 Dataset Schema & Metadata
 
 The AiMi ecosystem is powered by the **Ultimate Anime Dataset**, spanning **1917-2025**. This dataset is engineered specifically for RAG and Machine Learning applications.
