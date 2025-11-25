@@ -2,8 +2,6 @@
 
 AiMi operates as a **Microservices Architecture**, separating the Recommendation Engine from the Receipt Generator for modularity and scalability.
 
-[INSERT IMAGE: Diagram or Screenshot of the File Folder Structure]
-
 ---
 
 ## 📦 Project Structure
